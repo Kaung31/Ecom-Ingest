@@ -1,0 +1,20 @@
+# Runtime ("serve") dependencies for the Modal GPU container.
+# Mirrors pyproject.toml minus dev/CLI-only tools (kaggle, streamlit).
+anthropic>=0.109.1
+chromadb>=1.5.9
+langgraph>=1.2.4
+langgraph-checkpoint-sqlite>=3.1.0
+ollama>=0.6.2
+open-clip-torch>=3.3.0
+opencv-python>=4.13.0.92
+pillow>=12.2.0
+pydantic>=2.13.4
+pydantic-settings>=2.5.0
+python-dotenv>=1.2.2
+rapidfuzz>=3.14.5
+ultralytics>=8.4.64
+
+# SSE API server
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9

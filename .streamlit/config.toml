@@ -1,0 +1,9 @@
+# Align Streamlit's client-side upload limit with the server-side cap enforced
+# in src/ecom_ingest/security/uploads.py (settings.max_upload_bytes = 15 MB).
+[server]
+maxUploadSize = 15
+headless = true
+
+[client]
+# Hide Streamlit's built-in "Deploy" button / dev toolbar (not relevant to this app).
+toolbarMode = "minimal"

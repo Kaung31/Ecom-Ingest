@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# project
+.venv/
+metadata_db/
+checkpoints.sqlite
+temp_cropped.jpg
+*.pt
+.env
+data/catalog_images/*
+data/test_uploads/*
+!data/.gitkeep
+__pycache__/
+
+.DS_Store
+sbom.json
